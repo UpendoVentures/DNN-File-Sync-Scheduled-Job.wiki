@@ -1,0 +1,1 @@
+Donated to the [DNN Community](https://dnncommunity.org) by [Upendo Ventures](https://upendoventures.com/What/CMS/DNN).
