@@ -10,7 +10,7 @@ Once installed, you'll need to add the scheduled job and configure it as you des
 
 * [VIDEO: How to Use the DNN Scheduler](https://www.youtube.com/watch?v=s6YmO-9VVeg)  
 
-## Features  
+# Features  
 Beyond the obvious, this scheduled task will iterate through each site (portal) in a DNN instance and synchronize the file system and database for each site found.  
 
 If any exceptions occur, they will be logged in the `Log4Net` log file, as well as in the DNN Event Log.  
@@ -24,11 +24,11 @@ Finally, there is a symbols installation package included, should you need to de
 ## Configuration Values  
 The following values are suggested when configuring the scheduled job.  
 
-* Friendly Name:  Synchronize Portals Folders  
-* Full Class Name and Assembly:  Upendo.Libraries.FileSync.ScheduledJobs.SyncFiles, Upendo.Libraries.FileSync
-* Retain Schedule History:  5
-* Frequency:  1 Day
-* Retry Time Lapse:  1 Hour
+* __Friendly Name__:  `Synchronize Portals Folders`  
+* __Full Class Name and Assembly__:  `Upendo.Libraries.FileSync.ScheduledJobs.SyncFiles, Upendo.Libraries.FileSync`  
+* __Retain Schedule History__:  `5`  
+* __Frequency__:  `1 Day`  
+* __Retry Time Lapse__:  `1 Hour`  
 
 The only item above that is not optional in how it's configured is the Full Class and Assembly.  That value must match identically.  The remaining values may be updated to match your desired implementation and outcome. 
 
