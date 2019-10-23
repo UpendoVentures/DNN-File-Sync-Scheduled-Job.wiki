@@ -1,11 +1,11 @@
 This is a scheduled job that's created to allow you to synchronize all of the files in your `Portals/*` folders with the database in DNN.  
 
-# How to Use  
+# Installation  
 Install this extension using the installation wizard in DNN, like any other extension.  
 
 * [VIDEO: How to Install Extensions in DNN](https://www.youtube.com/watch?v=MgLaV0J_eLk)  
 
-# How to Configure  
+# Configuration  
 Once installed, you'll need to add the scheduled job and configure it as you desire.  You'll find a video overview of the scheduler below.  
 
 * [VIDEO: How to Use the DNN Scheduler](https://www.youtube.com/watch?v=s6YmO-9VVeg)  
